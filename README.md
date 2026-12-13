@@ -55,13 +55,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 📜 📒 🧰 🥐 🦖 Utilities Event Ledger
+## 🌿 Utilities Event Ledger
 
-**About:** ECO-SYS Utilities project focused on event history tracking, maintained in a dedicated repository.
+**About 🧭:** ECO-SYS Utilities project focused on event history 📜 tracking, maintained in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-utilities-event-ledger/](https://simoouahbighalinoa.github.io/eco-utilities-event-ledger/)
+📒 **Website:** [https://simoouahbighalinoa.github.io/eco-utilities-event-ledger/](https://simoouahbighalinoa.github.io/eco-utilities-event-ledger/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥐
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦖 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
